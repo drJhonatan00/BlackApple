@@ -44,3 +44,5 @@ The kernel asks the bootloader for an 800×600×32 linear framebuffer. If the bo
 - `linker.ld`, `grub/grub.cfg`, and `Makefile` — kernel and ISO build.
 
 Licensed under MIT; see `LICENSE`.
+
+<!-- watashi wa watashi sore dake -->
